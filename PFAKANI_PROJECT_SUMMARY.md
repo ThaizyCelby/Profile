@@ -1,11 +1,11 @@
-# Profile Update — Pfukani Cash Loans
+# Profile Update  Pfukani Cash Loans
 
 ## Changes Made
 
 ### File modified: `index.html`
 
-1. **Projects counter updated** — hero stats now show 5 projects (was 4).
-2. **New project card added** — "Pfukani Cash Loans" appended to the portfolio grid:
+1. **Projects counter updated**  hero stats now show 5 projects (was 4).
+2. **New project card added**  "Pfukani Cash Loans" appended to the portfolio grid:
    - Description: micro-lending platform connecting South Africans with ethical short-term loans
    - Tags: HTML/CSS, JavaScript, FinTech, Micro-lending
    - GitHub: https://github.com/ThaizyCelby/Pfukani_Cash_Loans.git
