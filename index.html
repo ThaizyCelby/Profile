@@ -1,645 +1,677 @@
-<!-- ============================================ -->
-<!-- index.html - Main HTML Structure            -->
-<!-- ============================================ -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Given Prince MABHENA | IT Professional Portfolio</title>
+    <title>Given Prince Mabhena | Graduate Python &amp; Django Developer</title>
 
-    <!-- Meta Tags for SEO -->
-    <meta name="description" content="IT Professional & Developer portfolio  Python, Cyber Security, Cisco Networking, and Web Development." />
-    <meta name="author" content="Given Prince MABHENA" />
-    <meta name="keywords" content="IT, Developer, Python, Cyber Security, Cisco, Portfolio, Ethical Hacking" />
-    <link rel="icon" href="profile.jpeg" type="image/png">
+    <meta name="description" content="BCom Information Systems graduate and Python/Django developer building practical business systems, lending platforms, and community tools. Based in South Africa." />
+    <meta name="author" content="Given Prince Mabhena" />
+    <meta name="keywords" content="Python Developer, Django Developer, Information Systems Graduate, South Africa, Portfolio, PostgreSQL, REST APIs" />
 
-    <!-- Open Graph -->
-    <meta property="og:title" content="Given Prince MABHENA | IT Portfolio" />
-    <meta property="og:description" content="IT Professional & Developer  Python, Cyber Security, Cisco Networking." />
+    <link rel="icon" href="profile.jpeg" type="image/png" />
+
+    <meta property="og:title" content="Given Prince Mabhena | Graduate Python &amp; Django Developer" />
+    <meta property="og:description" content="BCom Information Systems graduate building practical digital solutions with Python and Django." />
     <meta property="og:type" content="website" />
+    <meta property="og:image" content="profile.jpeg" />
 
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
-    <!-- AOS Animation Library -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
-    <!-- Custom Styles -->
     <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-    <!-- ===== GLOW ORBS ===== -->
-    <div class="orb"></div>
-    <div class="orb orb--bottom"></div>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- ===== NAVIGATION ===== -->
+    <!-- NAVIGATION -->
     <nav class="navbar" id="navbar">
-        <div class="container">
-            <div class="nav-brand">
-                <span>GP</span> MABHENA
-                <span class="badge">IT</span>
-            </div>
+        <div class="container nav-container">
+            <a href="#profile" class="nav-brand" aria-label="Given Prince Mabhena home">
+                <span class="brand-mark">GP</span>
+                <span class="brand-text">MABHENA</span>
+            </a>
 
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                <i class="fas fa-bars"></i>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
+                <span class="nav-toggle-bar"></span>
             </button>
 
-            <div class="nav-links" id="navLinks">
-                <a href="#profile" class="active" data-section="profile">Profile</a>
-                <a href="#skills" data-section="skills">Skills</a>
-                <a href="#experience" data-section="experience">Certificates</a>
-                <a href="#portfolio" data-section="portfolio">Portfolio</a>
-                <a href="#contact" data-section="contact">Contact</a>
+            <div class="nav-links" id="navLinks" role="navigation">
+                <a href="#profile" class="nav-link active">Profile</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
             </div>
         </div>
     </nav>
 
-    <!-- ===== PROFILE / HERO SECTION ===== -->
-    <section class="page-section active" id="profile">
-        <div class="container">
-            <div class="hero-grid">
-                <div class="hero-content" data-aos="fade-right" data-aos-duration="800">
-                    <div class="greeting">
-                        <i class="fas fa-hand-peace" style="margin-right:6px;"></i>
-                        Hello, I'm
+    <main id="main-content">
+
+        <!-- HERO / PROFILE -->
+        <section class="page-section hero-section active" id="profile">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content" data-aos="fade-right" data-aos-duration="700">
+                        <p class="hero-eyebrow">
+                            <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+                            BCom Information Systems · University of Johannesburg
+                        </p>
+
+                        <h1>
+                            Given Prince<br />
+                            <span class="highlight">Mabhena</span>
+                        </h1>
+
+                        <p class="hero-role">Graduate | Python &amp; Django Developer</p>
+
+                        <p class="hero-lead">
+                            I build practical digital solutions through software development —
+                            combining an Information Systems foundation with hands-on Python
+                            and Django work to create business systems, lending platforms,
+                            and community-focused web tools.
+                        </p>
+
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn btn-primary">
+                                <i class="fas fa-folder-open" aria-hidden="true"></i>
+                                Explore My Projects
+                            </a>
+                            <a href="Documents/Given_Prince_Mabhena.pdf" class="btn btn-outline" download>
+                                <i class="fas fa-download" aria-hidden="true"></i>
+                                Download CV
+                            </a>
+                            <a href="#contact" class="btn btn-outline">
+                                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                                Contact Me
+                            </a>
+                            <a href="https://github.com/ThaizyCelby" class="btn btn-outline" target="_blank" rel="noopener">
+                                <i class="fab fa-github" aria-hidden="true"></i>
+                                View GitHub
+                            </a>
+                        </div>
                     </div>
-                    <h1>
-                        Given Prince<br />
-                        <span class="highlight">MABHENA</span>
-                    </h1>
-                    <div class="title-role">
-                        <i class="fas fa-code" style="color:var(--accent);margin-right:8px;"></i>
-                        IT Professional &amp; Developer
+
+                    <div class="hero-avatar" data-aos="fade-left" data-aos-duration="700">
+                        <div class="avatar-frame">
+                            <img src="profile.jpeg" alt="Given Prince Mabhena" width="360" height="360" loading="eager" />
+                        </div>
                     </div>
-                    <p>
-                        Passionate about building secure, scalable systems and crafting
-                        elegant digital experiences. Currently expanding my expertise in
-                        <strong style="color:var(--accent);">ethical hacking</strong> and
-                        <strong style="color:var(--accent);">network security</strong>.
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="page-section" id="about">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <p class="section-label">
+                        <i class="fas fa-user" aria-hidden="true"></i>
+                        Background
                     </p>
-                    <div class="hero-actions">
-                        <a href="#contact" class="btn btn-primary" data-section="contact">
-                            <i class="fas fa-paper-plane"></i> Get in Touch
-                        </a>
-                        <a href="#portfolio" class="btn btn-outline" data-section="portfolio">
-                            <i class="fas fa-folder-open"></i> View Work
-                        </a>
-                        <a href="Documents/Given_Prince_Mabhena.pdf" class="btn btn-outline" download>
-                            <i class="fas fa-download"></i> Download CV
-                        </a>
-                    </div>
-                    <div class="hero-stats">
-                        <div class="stat">
-                            <span class="number" data-counter="3">0</span>
-                            <span class="label">Certifications</span>
-                        </div>
-                        <div class="stat">
-                            <span class="number" data-counter="6">0</span>
-                            <span class="label">Projects</span>
-                        </div>
-                        <div class="stat">
-                            <span class="number" data-counter="1">0</span>
-                            <span class="label">In Progress</span>
-                        </div>
-                    </div>
+                    <h2 class="section-title">About <span>Me</span></h2>
                 </div>
 
-                <div class="hero-avatar" data-aos="fade-left" data-aos-duration="800">
-                    <div class="avatar-ring">
-                        <div class="inner">
-                            <img src="profile.jpeg" alt="Given Prince MABHENA" />
-                           
+                <div class="about-grid">
+                    <div class="about-text" data-aos="fade-up" data-aos-delay="100">
+                        <p>
+                            I completed a Bachelor of Commerce in Information Systems at the
+                            University of Johannesburg. That degree gave me a grounding in how
+                            organisations use data, processes, and technology — and it led me
+                            toward software development as the place where I can turn that
+                            understanding into working systems.
+                        </p>
+                        <p>
+                            My primary tools are <strong>Python</strong> and
+                            <strong>Django</strong>. I have built a Django-based lending
+                            management foundation with role-based access control, secure
+                            authentication, and a PostgreSQL/Redis/Celery architecture, as
+                            well as a Django community-projects platform that uses Bootstrap
+                            and Chart.js for its interface and dashboards. Alongside those, I
+                            maintain static HTML/CSS/JavaScript sites for micro-lending
+                            businesses and an education-information platform for South African
+                            students.
+                        </p>
+                        <p>
+                            I work independently on digital services and IT support, and I
+                            approach development as a combination of structured thinking and
+                            practical delivery: understand the workflow first, model the data
+                            carefully, then build the smallest system that actually solves the
+                            problem. I am now looking for graduate programmes, junior
+                            Python/Django roles, and freelance business-system projects where I
+                            can contribute to real software from day one.
+                        </p>
+                    </div>
+
+                    <aside class="about-sidebar" data-aos="fade-up" data-aos-delay="200">
+                        <div class="info-card">
+                            <h3>Quick facts</h3>
+                            <ul>
+                                <li><i class="fas fa-map-pin" aria-hidden="true"></i> South Africa</li>
+                                <li><i class="fas fa-graduation-cap" aria-hidden="true"></i> BCom Information Systems</li>
+                                <li><i class="fas fa-code" aria-hidden="true"></i> Python · Django · JavaScript</li>
+                                <li><i class="fas fa-database" aria-hidden="true"></i> PostgreSQL · SQL · REST APIs</li>
+                                <li><i class="fas fa-briefcase" aria-hidden="true"></i> Independent digital services &amp; IT support (since 2024)</li>
+                            </ul>
                         </div>
-                    </div>
-                    <div class="floating-badge floating-badge--1">
-                        <i class="fab fa-python"></i>
-                    </div>
-                    <div class="floating-badge floating-badge--2">
-                        <i class="fas fa-shield-alt"></i>
-                    </div>
-                    <div class="floating-badge floating-badge--3">
-                        <i class="fas fa-network-wired"></i>
-                    </div>
+                    </aside>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ===== SKILLS SECTION ===== -->
-    <section class="page-section" id="skills">
-        <div class="container">
-            <div class="section-label" data-aos="fade-up">
-                <i class="fas fa-cog" style="margin-right:6px;"></i> Expertise
-            </div>
-            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
-                Technical <span>Skills</span>
-            </h2>
-            <p class="section-sub" data-aos="fade-up" data-aos-delay="200">
-                Core competencies and technologies I work with daily.
-            </p>
-
-            <!-- Skill Cards Grid -->
-            <div class="skills-grid">
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="50">
-                    <div class="icon"><i class="fab fa-python"></i></div>
-                    <div class="name">Python</div>
-                    <div class="level">Advanced</div>
-                    <div class="progress-bar">
-                        <div class="progress-fill" data-width="90%"></div>
-                    </div>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
-                    <div class="icon"><i class="fab fa-js"></i></div>
-                    <div class="name">JavaScript</div>
-                    <div class="level">Intermediate</div>
-                    <div class="progress-bar">
-                        <div class="progress-fill" data-width="70%"></div>
-                    </div>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="150">
-                    <div class="icon"><i class="fab fa-html5"></i></div>
-                    <div class="name">HTML5 / CSS3</div>
-                    <div class="level">Advanced</div>
-                    <div class="progress-bar">
-                        <div class="progress-fill" data-width="85%"></div>
-                    </div>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="200">
-                    <div class="icon"><i class="fas fa-network-wired"></i></div>
-                    <div class="name">Cisco Networking</div>
-                    <div class="level">Intermediate</div>
-                    <div class="progress-bar">
-                        <div class="progress-fill" data-width="65%"></div>
-                    </div>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="250">
-                    <div class="icon"><i class="fas fa-shield-alt"></i></div>
-                    <div class="name">Cyber Security</div>
-                    <div class="level">Intermediate</div>
-                    <div class="progress-bar">
-                        <div class="progress-fill" data-width="60%"></div>
-                    </div>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="300">
-                    <div class="icon"><i class="fas fa-code-branch"></i></div>
-                    <div class="name">Git / GitHub</div>
-                    <div class="level">Advanced</div>
-                    <div class="progress-bar">
-                        <div class="progress-fill" data-width="80%"></div>
-                    </div>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="350">
-                    <div class="icon"><i class="fas fa-cloud"></i></div>
-                    <div class="name">Cloud Platforms</div>
-                    <div class="level">Intermediate</div>
-                    <div class="progress-bar">
-                        <div class="progress-fill" data-width="55%"></div>
-                    </div>
-                </div>
-                <div class="skill-card" data-aos="zoom-in" data-aos-delay="400">
-                    <div class="icon"><i class="fas fa-database"></i></div>
-                    <div class="name">SQL / NoSQL</div>
-                    <div class="level">Intermediate</div>
-                    <div class="progress-bar">
-                        <div class="progress-fill" data-width="65%"></div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Extra Skills Tags -->
-            <div class="skills-extra" data-aos="fade-up" data-aos-delay="450">
-                <span class="tag"><i class="fas fa-check-circle" style="color:var(--accent);margin-right:4px;"></i> OOP</span>
-                <span class="tag"><i class="fas fa-check-circle" style="color:var(--accent);margin-right:4px;"></i> REST APIs</span>
-                <span class="tag"><i class="fas fa-check-circle" style="color:var(--accent);margin-right:4px;"></i> Packet Tracer</span>
-                <span class="tag"><i class="fas fa-check-circle" style="color:var(--accent);margin-right:4px;"></i> PCAP</span>
-                <span class="tag">
-                    <i class="fas fa-check-circle" style="color:var(--accent);margin-right:4px;"></i>
-                    Ethical Hacking
-                    <span style="color:var(--text-muted);font-weight:400;">(in progress)</span>
-                </span>
-                <span class="tag"><i class="fas fa-check-circle" style="color:var(--accent);margin-right:4px;"></i> IoT</span>
-                <span class="tag"><i class="fas fa-check-circle" style="color:var(--accent);margin-right:4px;"></i> Linux</span>
-                <span class="tag"><i class="fas fa-check-circle" style="color:var(--accent);margin-right:4px;"></i> Docker</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== EXPERIENCE / CERTIFICATES SECTION ===== -->
-    <section class="page-section" id="experience">
-        <div class="container">
-            <div class="section-label" data-aos="fade-up">
-                <i class="fas fa-award" style="margin-right:6px;"></i> Credentials
-            </div>
-            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
-                Certificates &amp; <span>Accomplishments</span>
-            </h2>
-            <p class="section-sub" data-aos="fade-up" data-aos-delay="200">
-                Verified certifications from Cisco Networking Academy and OpenEDG Python Institute.
-            </p>
-
-            <div class="cert-grid">
-                <!-- Python Essentials 2 -->
-                <div class="cert-card" data-aos="flip-left" data-aos-delay="50">
-                    <div class="icon"><i class="fab fa-python"></i></div>
-                    <h3>Python Essentials 2</h3>
-                    <div class="issuer">Cisco Networking Academy · OpenEDG Python Institute</div>
-                    <div class="desc">
-                        Designed, debugged, and refactored multi‑module Python programs.
-                        Modeled real‑life problems in OOP. Prepared for PCAP – Certified
-                        Associate in Python Programming.
-                    </div>
-                    <div class="badge-row">
-                        <span><i class="fas fa-check" style="color:var(--accent);"></i> Student Level</span>
-                        <span><i class="fas fa-code" style="color:var(--accent);"></i> Python 3</span>
-                    </div>
-                    <div class="status"><i class="fas fa-check-circle"></i> Completed</div>
-                    <a href="Documents/Python_Essentials_2_certificate.pdf" class="btn btn-outline" download>
-                            <i class="fas fa-download"></i> Download</a>
-                </div>
-                
-
-                <!-- Cyber Threat Management -->
-                <div class="cert-card" data-aos="flip-left" data-aos-delay="150">
-                    <div class="icon"><i class="fas fa-shield-alt"></i></div>
-                    <h3>Cyber Threat Management</h3>
-                    <div class="issuer">Cisco Networking Academy</div>
-                    <div class="desc">
-                        Comprehensive training on identifying, analyzing, and mitigating
-                        cyber threats. Covered threat intelligence, risk management, and
-                        incident response frameworks.
-                    </div>
-                    <div class="badge-row">
-                        <span><i class="fas fa-shield" style="color:var(--accent);"></i> Threat Analysis</span>
-                        <span><i class="fas fa-bug" style="color:var(--accent);"></i> Risk Mitigation</span>
-                    </div>
-                    <div class="status"><i class="fas fa-check-circle"></i> Completed</div>
-                    <a href="Documents/Cyber_Threat_Management_certificate.pdf" class="btn btn-outline" download>
-                            <i class="fas fa-download"></i> Download</a>
-                </div>
-                
-
-                <!-- Cisco Packet Tracer -->
-                <div class="cert-card" data-aos="flip-left" data-aos-delay="250">
-                    <div class="icon"><i class="fas fa-network-wired"></i></div>
-                    <h3>Getting Started with Cisco Packet Tracer</h3>
-                    <div class="issuer">Cisco Networking Academy</div>
-                    <div class="desc">
-                        Hands‑on experience with network simulation. Designed and
-                        configured virtual networks, practiced routing, switching, and
-                        basic network troubleshooting.
-                    </div>
-                    <div class="badge-row">
-                        <span><i class="fas fa-server" style="color:var(--accent);"></i> Network Simulation</span>
-                        <span><i class="fas fa-sitemap" style="color:var(--accent);"></i> Routing &amp; Switching</span>
-                    </div>
-                    <div class="status"><i class="fas fa-check-circle"></i> Completed</div>
-                    <a href="Documents/Cisco_Packet_Tracer_certificate.pdf" class="btn btn-outline" download>
-                            <i class="fas fa-download"></i> Download
-                    </a>
-                </div>
-                
-
-                <!-- Pending: Ethical Hacking -->
-                <div class="cert-card" data-aos="flip-left" data-aos-delay="350">
-                    <div class="icon"><i class="fas fa-user-secret"></i></div>
-                    <h3>Ethical Hacking</h3>
-                    <div class="issuer">Cisco Networking Academy</div>
-                    <div class="desc">
-                        Currently enrolled in the Ethical Hacking program. Learning
-                        penetration testing, vulnerability assessment, and defensive
-                        strategies to secure modern IT infrastructures.
-                    </div>
-                    
-                    <div class="badge-row">
-                        <span><i class="fas fa-hourglass-half" style="color:#ffc107;"></i> In Progress</span>
-                        <span><i class="fas fa-lock" style="color:#ffc107;"></i> Pen Testing</span>
-                    </div>
-                    <div class="status pending"><i class="fas fa-spinner fa-pulse"></i> Pending Completion</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== PORTFOLIO SECTION ===== -->
-    <section class="page-section" id="portfolio">
-        <div class="container">
-            <div class="section-label" data-aos="fade-up">
-                <i class="fas fa-laptop-code" style="margin-right:6px;"></i> Projects
-            </div>
-            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
-                Featured <span>Work</span>
-            </h2>
-            <p class="section-sub" data-aos="fade-up" data-aos-delay="200">
-                A selection of projects I've built  from education platforms to community tools.
-            </p>
-
-            <div class="portfolio-grid">
-                <!-- Project 1: WML System (Wethu ML) -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="50">
-                    <div class="thumb" style="background:linear-gradient(135deg,#1a2a3a,#0b1a2a);">
-                        <i class="fas fa-microchip"></i>
-                        <div class="overlay"></div>
-                    </div>
-                    <div class="body">
-                        <h3>WML System</h3>
-                        <p>Wethu ML system  a machine learning powered lending platform.</p>
-                        <div class="tags">
-                            <span>Machine Learning</span>
-                            <span>Python</span>
-                            <span>FinTech</span>
-                        </div>
-                        <div class="links">
-                            <a href="https://github.com/ThaizyCelby/WML_System.git" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="https://givenprince.pythonanywhere.com" target="_blank" rel="noopener">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2: Pfukani Cash Loans -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="150">
-                    <div class="thumb" style="background:linear-gradient(135deg,#2a2a1a,#1a1a0b);">
-                        <i class="fas fa-hand-holding-usd"></i>
-                        <div class="overlay"></div>
-                    </div>
-                    <div class="body">
-                        <h3>Pfukani Cash Loans</h3>
-                        <p>A micro-lending platform connecting South Africans with ethical short-term loans. Built with HTML, CSS, and vanilla JavaScript.</p>
-                        <div class="tags">
-                            <span>HTML/CSS</span>
-                            <span>JavaScript</span>
-                            <span>FinTech</span>
-                            <span>Micro-lending</span>
-                        </div>
-                        <div class="links">
-                            <a href="https://github.com/ThaizyCelby/Pfukani_Cash_Loans.git" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="https://pfukani.co.za" target="_blank" rel="noopener">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3: Wethu Lenders (wethuml.co.za) -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="250">
-                    <div class="thumb" style="background:linear-gradient(135deg,#2a1a3a,#1a0b2a);">
-                        <i class="fas fa-hand-holding-usd"></i>
-                        <div class="overlay"></div>
-                    </div>
-                    <div class="body">
-                        <h3>Wethu Lenders</h3>
-                        <p>A lending platform concept designed to connect small businesses with ethical micro-lenders.</p>
-                        <div class="tags">
-                            <span>JavaScript</span>
-                            <span>Node.js</span>
-                            <span>FinTech</span>
-                        </div>
-                        <div class="links">
-                            <a href="https://github.com/ThaizyCelby/Wethu_Lenders.git" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="https://wethuml.co.za" target="_blank" rel="noopener">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4: SA Education Guide -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="350">
-                    <div class="thumb" style="background:linear-gradient(135deg,#1a2a3a,#0b1a2a);">
-                        <i class="fas fa-graduation-cap"></i>
-                        <div class="overlay"></div>
-                    </div>
-                    <div class="body">
-                        <h3>SA Education Guide</h3>
-                        <p>An information hub for students in South Africa, aggregating resources, bursaries, and study guides.</p>
-                        <div class="tags">
-                            <span>HTML/CSS</span>
-                            <span>JavaScript</span>
-                            <span>Education</span>
-                        </div>
-                        <div class="links">
-                            <a href="https://github.com/ThaizyCelby/Sa_Education_Guide.git" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="https://thaizycelby.github.io/Sa_Education_Guide/" target="_blank" rel="noopener">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 5: CommunityBuild -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="450">
-                    <div class="thumb" style="background:linear-gradient(135deg,#1a3a2a,#0b2a1a);">
-                        <i class="fas fa-people-arrows"></i>
-                        <div class="overlay"></div>
-                    </div>
-                    <div class="body">
-                        <h3>CommunityBuild</h3>
-                        <p>A platform for community-driven projects and collaboration. Hosted live on PythonAnywhere.</p>
-                        <div class="tags">
-                            <span>Python</span>
-                            <span>Django</span>
-                            <span>Community</span>
-                        </div>
-                        <div class="links">
-                            <a href="https://github.com/ThaizyCelby/CommunityBuild.git" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                            <a href="https://thaizycelby.pythonanywhere.com" target="_blank" rel="noopener">
-                                <i class="fas fa-external-link-alt"></i> Live Demo
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 6: Portfolio Site -->
-                <div class="project-card" data-aos="fade-up" data-aos-delay="550">
-                    <div class="thumb" style="background:linear-gradient(135deg,#1a2a3a,#0a1a2a);">
-                        <i class="fas fa-user-circle"></i>
-                        <div class="overlay"></div>
-                    </div>
-                    <div class="body">
-                        <h3>Professional Portfolio</h3>
-                        <p>This very website  a modern, responsive IT portfolio showcasing my certifications and projects.</p>
-                        <div class="tags">
-                            <span>HTML/CSS</span>
-                            <span>JavaScript</span>
-                            <span>Portfolio</span>
-                        </div>
-                        <div class="links">
-                            <a href="https://thaizycelby.github.io/My-Profile/" target="_blank" rel="noopener">
-                                <i class="fas fa-external-link-alt"></i> Live
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== CONTACT SECTION ===== -->
-    <section class="page-section" id="contact">
-        <div class="container">
-            <div class="section-label" data-aos="fade-up">
-                <i class="fas fa-envelope" style="margin-right:6px;"></i> Connect
-            </div>
-            <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">
-                Get In <span>Touch</span>
-            </h2>
-            <p class="section-sub" data-aos="fade-up" data-aos-delay="200">
-                Have a project in mind or just want to say hello? I'd love to hear from you.
-            </p>
-
-            <div class="contact-wrap">
-                <div class="contact-info" data-aos="fade-right" data-aos-delay="300">
-                    <h3>Let's talk</h3>
-                    <p>
-                        I'm currently open to new opportunities, collaborations, and
-                        interesting projects. Reach out anytime.
+        <!-- SKILLS -->
+        <section class="page-section" id="skills">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <p class="section-label">
+                        <i class="fas fa-cog" aria-hidden="true"></i>
+                        Capabilities
                     </p>
-
-                    <div class="contact-item">
-                        <div class="icon"><i class="fas fa-envelope"></i></div>
-                        <div class="text">
-                            Email
-                            <small>
-                                <a href="mailto:Givenyprincey2027@gmail.com" style="color:var(--accent);">
-                                    Givenyprincey2027@gmail.com
-                                </a>
-                            </small>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <div class="icon"><i class="fab fa-whatsapp"></i></div>
-                        <div class="text">
-                            WhatsApp
-                            <small>
-                                <a href="https://wa.me/27728672014" target="_blank" rel="noopener" style="color:var(--accent);">
-                                    072 867 2014
-                                </a>
-                            </small>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <div class="icon"><i class="fas fa-phone"></i></div>
-                        <div class="text">
-                            Call
-                            <small>
-                                <a href="tel:+27728672014" style="color:var(--accent);">
-                                    072 867 2014
-                                </a>
-                            </small>
-                        </div>
-                    </div>
-
-                    <div class="contact-item">
-                        <div class="icon"><i class="fab fa-github"></i></div>
-                        <div class="text">
-                            GitHub
-                            <small>
-                                <a href="https://github.com/ThaizyCelby" target="_blank" rel="noopener" style="color:var(--accent);">
-                                    github.com/ThaizyCelby
-                                </a>
-                            </small>
-                        </div>
-                    </div>
-
-                    <!-- <div class="contact-item">
-                        <div class="icon"><i class="fas fa-globe"></i></div>
-                        <div class="text">
-                            Portfolio
-                            <small>
-                                <a href="https://thaizycelby.github.io/My-Profile/" target="_blank" rel="noopener" style="color:var(--accent);">
-                                    thaizycelby.github.io/My-Profile
-                                </a>
-                            </small>
-                        </div>
-                    </div> -->
+                    <h2 class="section-title">Technical <span>Skills</span></h2>
+                    <p class="section-sub">
+                        Grouped by how I actually use them in projects — no arbitrary percentage scores.
+                    </p>
                 </div>
 
-                <!-- ===== CONTACT SECTION ===== -->
-                
+                <div class="skills-categories">
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="50">
+                        <div class="category-header">
+                            <i class="fas fa-laptop-code" aria-hidden="true"></i>
+                            <h3>Programming &amp; Development</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><i class="fab fa-python" aria-hidden="true"></i> Python</li>
+                            <li><i class="fas fa-layer-group" aria-hidden="true"></i> Django</li>
+                            <li><i class="fab fa-html5" aria-hidden="true"></i> HTML5</li>
+                            <li><i class="fab fa-css3-alt" aria-hidden="true"></i> CSS3</li>
+                            <li><i class="fab fa-js" aria-hidden="true"></i> JavaScript</li>
+                            <li><i class="fab fa-bootstrap" aria-hidden="true"></i> Bootstrap</li>
+                        </ul>
+                    </div>
 
-                <form class="contact-form" id="contactForm" data-aos="fade-left" data-aos-delay="400" novalidate>
-    <div class="form-group">
-        <label for="name">Your Name</label>
-        <input type="text" id="name" name="name" placeholder="John Doe" required />
-        <span class="error-message" id="nameError"></span>
-    </div>
-    <div class="form-group">
-        <label for="email">Email Address</label>
-        <input type="email" id="email" name="email" placeholder="john@example.com" required />
-        <span class="error-message" id="emailError"></span>
-    </div>
-    <div class="form-group">
-        <label for="subject">Subject</label>
-        <input type="text" id="subject" name="subject" placeholder="Project inquiry, Collaboration, etc." />
-    </div>
-    <div class="form-group">
-        <label for="message">Message</label>
-        <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
-        <span class="error-message" id="messageError"></span>
-    </div>
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                        <div class="category-header">
+                            <i class="fas fa-database" aria-hidden="true"></i>
+                            <h3>Databases &amp; Backend</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><i class="fas fa-table" aria-hidden="true"></i> SQL</li>
+                            <li><i class="fas fa-database" aria-hidden="true"></i> PostgreSQL</li>
+                            <li><i class="fas fa-project-diagram" aria-hidden="true"></i> Database design</li>
+                            <li><i class="fas fa-exchange-alt" aria-hidden="true"></i> REST APIs</li>
+                            <li><i class="fas fa-cubes" aria-hidden="true"></i> Object-Oriented Programming</li>
+                        </ul>
+                    </div>
 
-    <!-- Action buttons (hidden until form is valid) -->
-    <div class="form-actions" id="formActions" style="display: none;">
-        <button type="button" class="btn btn-whatsapp" id="whatsappBtn">
-            <i class="fab fa-whatsapp"></i> Send via WhatsApp
-        </button>
-        <button type="button" class="btn btn-email" id="emailBtn">
-            <i class="fas fa-envelope"></i> Send via Email
-        </button>
-    </div>
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="150">
+                        <div class="category-header">
+                            <i class="fas fa-tools" aria-hidden="true"></i>
+                            <h3>Development Tools</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><i class="fab fa-git-alt" aria-hidden="true"></i> Git</li>
+                            <li><i class="fab fa-github" aria-hidden="true"></i> GitHub</li>
+                            <li><i class="fas fa-code" aria-hidden="true"></i> PyCharm</li>
+                            <li><i class="fab fa-linux" aria-hidden="true"></i> Linux</li>
+                            <li><i class="fas fa-chart-bar" aria-hidden="true"></i> Chart.js</li>
+                        </ul>
+                    </div>
 
-    <div class="form-status" id="formStatus"></div>
-</form>
-
-
+                    <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                        <div class="category-header">
+                            <i class="fas fa-shield-alt" aria-hidden="true"></i>
+                            <h3>Networking &amp; Cybersecurity</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li><i class="fas fa-network-wired" aria-hidden="true"></i> Cisco Networking</li>
+                            <li><i class="fas fa-sitemap" aria-hidden="true"></i> Cisco Packet Tracer</li>
+                            <li><i class="fas fa-lock" aria-hidden="true"></i> Cybersecurity fundamentals</li>
+                            <li><i class="fas fa-terminal" aria-hidden="true"></i> Nmap &amp; Metasploit</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ===== FOOTER ===== -->
+        <!-- PROJECTS -->
+        <section class="page-section" id="projects">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <p class="section-label">
+                        <i class="fas fa-laptop-code" aria-hidden="true"></i>
+                        Selected work
+                    </p>
+                    <h2 class="section-title">Featured <span>Projects</span></h2>
+                    <p class="section-sub">
+                        Real systems with verifiable repositories and live deployments.
+                    </p>
+                </div>
+
+                <div class="projects-grid">
+
+                    <!-- WML System -->
+                    <article class="project-card" data-aos="fade-up" data-aos-delay="50">
+                        <div class="project-thumb" aria-hidden="true">
+                            <i class="fas fa-landmark"></i>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="project-status">MVP · Phase 1</span>
+                            </div>
+                            <h3>WML System — Wethu Micro Lenders</h3>
+                            <p class="project-problem">
+                                A lending business needed a secure, role-aware foundation for managing
+                                clients, loans, and repayments without exposing financial data.
+                            </p>
+                            <p>
+                                Django-based lending management foundation with a custom user model,
+                                RBAC role structure, Argon2 password hashing, Django Axes brute-force
+                                protection, audit logging, Redis-backed caching, and a
+                                PostgreSQL/Redis/Celery Docker architecture.
+                            </p>
+                            <ul class="project-tech">
+                                <li>Python</li>
+                                <li>Django</li>
+                                <li>PostgreSQL</li>
+                                <li>Redis</li>
+                                <li>Celery</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/ThaizyCelby/WML_System" target="_blank" rel="noopener">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                                <a href="https://givenprince.pythonanywhere.com/" target="_blank" rel="noopener">
+                                    <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live system
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Wethu Lenders -->
+                    <article class="project-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="project-thumb" aria-hidden="true">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="project-status">Live</span>
+                            </div>
+                            <h3>Wethu Lenders — Marketing Website</h3>
+                            <p class="project-problem">
+                                An NCR-registered micro lender needed a public-facing site that
+                                advertises its services and starts conversations without storing
+                                sensitive client data.
+                            </p>
+                            <p>
+                                Security-hardened static marketing website built with HTML, CSS, and
+                                vanilla JavaScript. No backend, no database, no user accounts — the
+                                conversion path sends visitors to WhatsApp with only the minimum
+                                fields needed to construct a message.
+                            </p>
+                            <ul class="project-tech">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>Static site</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/ThaizyCelby/Wethu_Lenders" target="_blank" rel="noopener">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                                <a href="https://wethuml.co.za" target="_blank" rel="noopener">
+                                    <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live site
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Pfukani Cash Loans -->
+                    <article class="project-card" data-aos="fade-up" data-aos-delay="150">
+                        <div class="project-thumb" aria-hidden="true">
+                            <i class="fas fa-hand-holding-usd"></i>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="project-status">Live</span>
+                            </div>
+                            <h3>Pfukani Cash Loans</h3>
+                            <p class="project-problem">
+                                A South African micro-lending business needed a clear, accessible
+                                website to present its loan products and contact channels.
+                            </p>
+                            <p>
+                                Website project for a micro-lending business, built with HTML, CSS,
+                                and JavaScript. Note: the repository description should be checked
+                                before adding any specific feature claims.
+                            </p>
+                            <ul class="project-tech">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/ThaizyCelby/Pfukani_Cash_Loans" target="_blank" rel="noopener">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                                <a href="https://pfukani.co.za" target="_blank" rel="noopener">
+                                    <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live site
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- SA Education Guide -->
+                    <article class="project-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="project-thumb" aria-hidden="true">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="project-status">Live</span>
+                            </div>
+                            <h3>SA Education Guide</h3>
+                            <p class="project-problem">
+                                South African students often struggle to find consistent information
+                                about universities, TVET colleges, APS requirements, and career
+                                pathways in one place.
+                            </p>
+                            <p>
+                                HTML-based information platform that consolidates university and
+                                TVET college information, course details, admission requirements
+                                (APS), career pathways, and entry-level job opportunities for South
+                                African students.
+                            </p>
+                            <ul class="project-tech">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                                <li>Education</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/ThaizyCelby/Sa_Education_Guide" target="_blank" rel="noopener">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                                <a href="https://thaizycelby.github.io/Sa_Education_Guide/" target="_blank" rel="noopener">
+                                    <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live site
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CommunityBuild -->
+                    <article class="project-card" data-aos="fade-up" data-aos-delay="250">
+                        <div class="project-thumb" aria-hidden="true">
+                            <i class="fas fa-people-arrows"></i>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="project-status">Live</span>
+                            </div>
+                            <h3>CommunityBuild</h3>
+                            <p class="project-problem">
+                                South African graduates need a way to connect with community projects
+                                where their skills can be used, while municipalities need visibility
+                                into bids and project progress.
+                            </p>
+                            <p>
+                                Django platform connecting graduates with community projects.
+                                Professionals bid on projects, submit inquiries, and collaborate;
+                                a municipality dashboard manages bids, projects, and inquiries.
+                                Built with Django, Bootstrap, and Chart.js.
+                            </p>
+                            <ul class="project-tech">
+                                <li>Python</li>
+                                <li>Django</li>
+                                <li>Bootstrap</li>
+                                <li>Chart.js</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://github.com/ThaizyCelby/CommunityBuild" target="_blank" rel="noopener">
+                                    <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                                </a>
+                                <a href="https://thaizycelby.pythonanywhere.com/" target="_blank" rel="noopener">
+                                    <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live system
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Portfolio -->
+                    <article class="project-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="project-thumb" aria-hidden="true">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta">
+                                <span class="project-status">Live</span>
+                            </div>
+                            <h3>Personal Portfolio</h3>
+                            <p class="project-problem">
+                                A recruiter-facing portfolio needs to present verifiable work
+                                clearly without inventing metrics or overselling capabilities.
+                            </p>
+                            <p>
+                                This site — a responsive, accessible portfolio built with semantic
+                                HTML, CSS, and vanilla JavaScript, showcasing projects,
+                                certifications, and contact options.
+                            </p>
+                            <ul class="project-tech">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+                            <div class="project-links">
+                                <a href="https://thaizycelby.github.io/My-Profile/" target="_blank" rel="noopener">
+                                    <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION & CERTIFICATIONS -->
+        <section class="page-section" id="education">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <p class="section-label">
+                        <i class="fas fa-award" aria-hidden="true"></i>
+                        Qualifications
+                    </p>
+                    <h2 class="section-title">Education &amp; <span>Certifications</span></h2>
+                </div>
+
+                <div class="education-grid">
+
+                    <div class="edu-card edu-card--degree" data-aos="fade-up" data-aos-delay="50">
+                        <div class="edu-icon"><i class="fas fa-university" aria-hidden="true"></i></div>
+                        <div class="edu-content">
+                            <p class="edu-type">Degree</p>
+                            <h3>Bachelor of Commerce in Information Systems</h3>
+                            <p class="edu-institution">University of Johannesburg</p>
+                            <p class="edu-note">Completed</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="edu-icon"><i class="fab fa-python" aria-hidden="true"></i></div>
+                        <div class="edu-content">
+                            <p class="edu-type">Certification</p>
+                            <h3>Python Essentials 2</h3>
+                            <p class="edu-institution">Cisco Networking Academy · OpenEDG Python Institute</p>
+                            <p class="edu-note">Completed · <a href="Documents/Python_Essentials_2_certificate.pdf" download>Download certificate</a></p>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-aos="fade-up" data-aos-delay="150">
+                        <div class="edu-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></div>
+                        <div class="edu-content">
+                            <p class="edu-type">Certification</p>
+                            <h3>Cyber Threat Management</h3>
+                            <p class="edu-institution">Cisco Networking Academy</p>
+                            <p class="edu-note">Completed · <a href="Documents/Cyber_Threat_Management_certificate.pdf" download>Download certificate</a></p>
+                        </div>
+                    </div>
+
+                    <div class="edu-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="edu-icon"><i class="fas fa-network-wired" aria-hidden="true"></i></div>
+                        <div class="edu-content">
+                            <p class="edu-type">Certification</p>
+                            <h3>Getting Started with Cisco Packet Tracer</h3>
+                            <p class="edu-institution">Cisco Networking Academy</p>
+                            <p class="edu-note">Completed · <a href="Documents/Cisco_Packet_Tracer_certificate.pdf" download>Download certificate</a></p>
+                        </div>
+                    </div>
+
+                    <div class="edu-card edu-card--progress" data-aos="fade-up" data-aos-delay="250">
+                        <div class="edu-icon"><i class="fas fa-user-secret" aria-hidden="true"></i></div>
+                        <div class="edu-content">
+                            <p class="edu-type">Course · In progress</p>
+                            <h3>Ethical Hacking</h3>
+                            <p class="edu-institution">Cisco Networking Academy</p>
+                            <p class="edu-note">Currently enrolled — not a completed certification.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="page-section" id="contact">
+            <div class="container">
+                <div class="section-header" data-aos="fade-up">
+                    <p class="section-label">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                        Get in touch
+                    </p>
+                    <h2 class="section-title">Contact <span>Me</span></h2>
+                    <p class="section-sub">
+                        For graduate programmes, junior Python/Django roles, or freelance business-system work.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info" data-aos="fade-right" data-aos-delay="100">
+                        <h3>Direct channels</h3>
+                        <p>
+                            The fastest way to reach me is WhatsApp or email. I am also available
+                            on LinkedIn and GitHub.
+                        </p>
+
+                        <ul class="contact-list">
+                            <li>
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                <div>
+                                    <span>Email</span>
+                                    <a href="mailto:Givenyprincey2027@gmail.com">Givenyprincey2027@gmail.com</a>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                                <div>
+                                    <span>WhatsApp</span>
+                                    <a href="https://wa.me/27728672014" target="_blank" rel="noopener">072 867 2014</a>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                                <div>
+                                    <span>LinkedIn</span>
+                                    <a href="https://www.linkedin.com/in/given-prince-mabhena-43067324a" target="_blank" rel="noopener">given-prince-mabhena</a>
+                                </div>
+                            </li>
+                            <li>
+                                <i class="fab fa-github" aria-hidden="true"></i>
+                                <div>
+                                    <span>GitHub</span>
+                                    <a href="https://github.com/ThaizyCelby" target="_blank" rel="noopener">github.com/ThaizyCelby</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <form class="contact-form" id="contactForm" data-aos="fade-left" data-aos-delay="150" novalidate>
+                        <div class="form-group">
+                            <label for="name">Name <span aria-hidden="true">*</span></label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name" />
+                            <p class="field-error" id="nameError" role="alert"></p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email <span aria-hidden="true">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+                            <p class="field-error" id="emailError" role="alert"></p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Graduate programme, freelance project, etc." />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message <span aria-hidden="true">*</span></label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me what you need help with." required></textarea>
+                            <p class="field-error" id="messageError" role="alert"></p>
+                        </div>
+
+                        <div class="form-actions" id="formActions" hidden>
+                            <button type="button" class="btn btn-primary" id="whatsappBtn">
+                                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                                Send via WhatsApp
+                            </button>
+                            <button type="button" class="btn btn-outline" id="emailBtn">
+                                <i class="fas fa-envelope" aria-hidden="true"></i>
+                                Send via Email
+                            </button>
+                        </div>
+
+                        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
-            <div class="socials">
-                <a href="https://github.com/ThaizyCelby" target="_blank" rel="noopener" aria-label="GitHub">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/given-prince-mabhena-43067324a" target="_blank" rel="noopener" aria-label="LinkedIn">
-                    <i class="fab fa-linkedin-in"></i>
-                </a>
-                <a href="https://wa.me/27728672014" target="_blank" rel="noopener" aria-label="WhatsApp">
-                    <i class="fab fa-whatsapp"></i>
-                </a>
-                <a href="mailto:Givenyprincey2027@gmail.com" aria-label="Email">
-                    <i class="fas fa-envelope"></i>
-                </a>
+            <div class="footer-top">
+                <a href="#profile" class="footer-brand">GP MABHENA</a>
+                <div class="footer-socials">
+                    <a href="https://github.com/ThaizyCelby" target="_blank" rel="noopener" aria-label="GitHub">
+                        <i class="fab fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/given-prince-mabhena-43067324a" target="_blank" rel="noopener" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                    <a href="https://wa.me/27728672014" target="_blank" rel="noopener" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                    </a>
+                    <a href="mailto:Givenyprincey2027@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
+                    </a>
+                </div>
             </div>
-            <p>
-                &copy; <span id="year"></span> <strong>Given Prince MABHENA</strong> 
-                Built with <i class="fas fa-heart" style="color:var(--accent);"></i>
-                and <i class="fas fa-code" style="color:var(--accent);"></i>
+            <p class="footer-copy">
+                &copy; <span id="year"></span> Given Prince Mabhena · BCom Information Systems · Python &amp; Django Developer
             </p>
         </div>
     </footer>
 
-    <!-- ===== SCRIPTS ===== -->
-    <!-- AOS Animation Library -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up" aria-hidden="true"></i>
+    </button>
+
     <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-    <!-- Custom JavaScript -->
     <script src="script.js"></script>
 </body>
 </html>
